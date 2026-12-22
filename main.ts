@@ -1,14 +1,13 @@
-// Lantern Bay Grand Prix (Node 22, standard library only): an original 8-kart,
-// 5-lap harbour kart racer. The game is this directory's game/ folder, plain
-// static files a desktop browser loads offline (game/index.html and its ES
-// modules in game/src/, no library and no network request): drift boosts,
-// five pickup items (turbo chili, bubble shield, oil slick, homing paper
-// plane, triple chili), a dirt shortcut across the hairpin, seven rival AI
-// drivers with rubber-banding, synthesized engine and effects, bilingual
-// English/Chinese UI. This program hands it in: it copies game/ and
-// screenshots/ from beside this file to /output and writes
-// /output/dossier.json, the summary the judge reads, with the vendored
-// make.fun library.
+// Lantern Bay Grand Prix — entry point (Node 22, standard library only).
+// The game itself is one self-contained page, game/index.html, that a desktop
+// browser plays offline: eight karts, five laps around a harbour island at
+// sunset, seven AI rivals, drift-charged boosts, five pickup items (turbo
+// chili, triple chili, bubble shield, oil slick, homing paper plane), a dirt
+// shortcut across the west hairpin, synthesized sound, and a bilingual
+// English/Chinese interface. No libraries, no network requests, no assets.
+// This program hands the entry in: it copies game/ and screenshots/ next to
+// this file into the output directory and writes dossier.json there — the
+// summary the judge reads — using the vendored make.fun library.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
